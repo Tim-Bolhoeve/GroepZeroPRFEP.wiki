@@ -4,48 +4,38 @@ ___________________________________________________________________________
 Use case
 
 
-
-
-
-
-
-
-
-
-
-
 Use case templates
-UC-01
-Beschrijving
-Naam
-Vakken opzoeken
-Beschrijving
-Actor kan vakken filteren door middel van een zoekbalk
-Actors
-Student, Onderwijscoördinator, Examencommissie, Onderwijscommissie
-Preconditie
-Actor moet ingelogd zijn
-Scenario
-Het systeem start op
-Actor klikt op de zoekbalk
-Actor voert zoekterm(en) in
-Systeem sluit af
-Postconditie
-Systeem laat een tabel zien met daarin de juiste gegevens gebaseerd op de zoekterm(en)
-Alternatief Scenario
-n.v.t
-Exception scenario
-UC-E-01
-Trigger
-Actor heeft een zoekterm ingevoerd die geen resultaten geeft
-Scenario
-Systeem start op
-Actor klikt op de zoekbalk
-Actor voert zoekterm(en) in
-Systeem geeft foutmelding dat er niet is om te laten zien 
-Systeem stuurt actor terug naar stap 2
-E-Postconditie
-n.v.t
+> UC-01
+> Beschrijving
+> Naam
+> Vakken opzoeken
+> Beschrijving
+> Actor kan vakken filteren door middel van een zoekbalk
+> Actors
+> Student, Onderwijscoördinator, Examencommissie, Onderwijscommissie
+> Preconditie
+> Actor moet ingelogd zijn
+> Scenario
+> Het systeem start op
+> Actor klikt op de zoekbalk
+> Actor voert zoekterm(en) in
+> Systeem sluit af
+> Postconditie
+> Systeem laat een tabel zien met daarin de juiste gegevens gebaseerd op de zoekterm(en)
+> Alternatief Scenario
+> n.v.t
+> Exception scenario
+> UC-E-01
+> Trigger
+> Actor heeft een zoekterm ingevoerd die geen resultaten geeft
+> Scenario
+> Systeem start op
+> Actor klikt op de zoekbalk
+> Actor voert zoekterm(en) in
+> Systeem geeft foutmelding dat er niet is om te laten zien 
+> Systeem stuurt actor terug naar stap 2
+> E-Postconditie
+> n.v.t
 
 
 
