@@ -1,5 +1,4 @@
 # Inhoudsopgave
-[Home|/]]
 [Aanleiding/Kwestie|Aanleiding---Kwestie]]
 [Organisatorische Context|Organisatorische-Context]]
 [User Stories|User-Stories]]
