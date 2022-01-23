@@ -1,0 +1,1 @@
+_Hier komt de Visie / Scope (Opdracht)_
