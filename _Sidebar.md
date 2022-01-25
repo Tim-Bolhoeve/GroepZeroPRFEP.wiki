@@ -6,4 +6,4 @@
 [[Visie/Scope|Visie---Scope]] 
 <hr/>
 
-[google docs](https://docs.google.com/document/d/1zn-6FsVegqmSoehHiirvQwHCXlp0TF0K_N_hO4k3t04/edit#)
+[google docs](https://docs.google.com/document/d/1zn-6FsVegqmSoehHiirvQwHCXlp0TF0K_N_hO4k3t04/edit#) - (En op [GitHub](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/blob/main/doc/index.md))
