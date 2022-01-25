@@ -1,5 +1,5 @@
 # Visie
-Een applicatie waarin je kunt inloggen als:
+Een bezem / conversie vak applicatie waarin je kunt inloggen als:
 
 * Student
 * Onderwijscommissie
