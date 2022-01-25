@@ -47,10 +47,6 @@ Ik wil leren omgaan met LitElement, Vaadin-Router en Redux om dynamisch een tabe
 ***
 
 
-"Voor deze learning story zouden we dan net als voor een User Story een template kunnen
-invullen. Want de vraag die nu ontstaan zijn. Welke kennis is nodig om de Login User Story
-te realiseren? Hoe kom je aan deze kennis? Hoe toon je aan dat je over de kennis beschikt?"
-
 #### Welke kennis is nodig?
 Redux om zo de state van de cursussen op te halen, LitElement om zo de tabellen netjes in te kunnen vullen en Vaadin-Router om zo de juiste pagina te laten zien na het zoeken van een cursus.
 
