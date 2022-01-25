@@ -1,1 +1,5 @@
-_Hier komt de Visie / Scope (Opdracht)_
+# Visie
+Rollen studenten, onderwijscommissie, examencommissie, onderwijscoördinator, administrator.
+
+
+# Scope
