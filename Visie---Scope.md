@@ -16,13 +16,26 @@ Om zo vakken op te zoeken, te archiveren, keuren, een nieuw vak voor te stellen,
 
 # Learning Stories (individueel)
 
-### Tim
-Ik wil leren omgaan met LitElement en Redux om dynamisch een tabel in te kunnen vullen zodat ik genoeg kennis heb voor het maken van mij user story (Als Student kan ik vakken opzoeken zodat ik informatie kan vinden over een vak).
+## Tim
+Ik wil leren omgaan met LitElement, Vaadin-Router en Redux om dynamisch een tabel in te kunnen vullen zodat ik genoeg kennis heb voor het maken van mij user story (Als Student kan ik vakken opzoeken zodat ik informatie kan vinden over een vak).
 
-### Jelle
+"Voor deze learning story zouden we dan net als voor een User Story een template kunnen
+invullen. Want de vraag die nu ontstaan zijn. Welke kennis is nodig om de Login User Story
+te realiseren? Hoe kom je aan deze kennis? Hoe toon je aan dat je over de kennis beschikt?"
 
-### Damian
+### Welke kennis is nodig?
+Redux om zo de state van de cursussen op te halen, LitElement om zo de tabellen netjes in te kunnen vullen en Vaadin-Router om zo de juiste pagina te laten zien na het zoeken van een cursus.
 
-### Kevin
+### Hoe kom ik aan deze kennis?
+Veel informatie uit de les / slides van de presentatie (die op te zoeken zijn in [Canvas](https://canvas.hu.nl/)), [Youtube](https://www.youtube.com/), [Lit documentatie](https://lit.dev/), [Vaadin-Router](https://vaadin.github.io/router/vaadin-router/#/namespaces/Router), [Redux](https://redux.js.org/introduction/getting-started) en natuurlijk, niet te vergeten [StackOverflow](https://stackoverflow.com/).
 
-### Ewout
+### Hoe toon ik aan dat ik over de kennis beschik?
+Via de branch: [tim-devlopment-2](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/tim-development-2) en daarin de commits die ik heb gemaakt.
+
+## Jelle
+
+## Damian
+
+## Kevin
+
+## Ewout
