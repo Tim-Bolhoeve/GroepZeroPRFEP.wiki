@@ -39,6 +39,25 @@ Via de branch: [tim-devlopment-2](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP
 ## Jelle
 
 ## Damian
+Voor deze periode wil ik graag leren hoe ik met Lit-Element, redux en Vaadin-Router een custom component kan maken die data kan opslaan en actions kan uitvoeren die ervoor zorgt dat data gekeurd kan worden.
+
+
+***
+
+
+"Voor deze learning story zouden we dan net als voor een User Story een template kunnen
+invullen. Want de vraag die nu ontstaan zijn. Welke kennis is nodig om de Login User Story
+te realiseren? Hoe kom je aan deze kennis? Hoe toon je aan dat je over de kennis beschikt?"
+
+### Welke kennis is nodig?
+Via redux kan ik de state van een cursus bepalen. Vaadin router zorgt ervoor dat mijn pagina een pad heeft en ik dus mijn pagina kan laden. Via litElement kan ik zorgen dat de lijst goed ingevult is.
+
+### Hoe kom ik aan deze kennis?
+De meeste informatie komt van de slides en google. Sites als w3school en StackOverflow hebben me erg geholpen. Maar ook verschillende youtube videos hebben me belangerijke dingen geleerd.
+
+### Hoe toon ik aan dat ik over de kennis beschik?
+Alles wat ik gedaan heb en moest doen staan in de documentatie en de [damian-development](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/damian-development) branch.
+
 
 ## Kevin
 
