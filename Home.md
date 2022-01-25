@@ -1,5 +1,5 @@
 # Visie/Scope Document
 
-Hier zal straks het visie/scope document komen.
+_Kijk in de side-bar voor de inhoudsopgave_
 
 _Een website applicatie gemaakt op de HU door studentengroep "Zero"_
