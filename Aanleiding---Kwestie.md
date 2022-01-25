@@ -9,4 +9,4 @@ Ze wilde ook dat de mensen met hogere rechten op de applicatie (onderwijscoördi
 Na het aanpassen zou het dan ook nog mooi zijn als de aangepaste data weer geëxporteerd kan worden naar een Excel bestand. 
 
 ## Huidig Process
-![bpmn-model-current-process](../../raw/main/.assets/wiki/models/bpmn-model_huidig_process.png)
+![bpmn-model-current-process](https://raw.githubusercontent.com/Tim-Bolhoeve/GroepZeroPRFEP/main/.assets/wiki/models/bpmn-model_huidig_process.png)
