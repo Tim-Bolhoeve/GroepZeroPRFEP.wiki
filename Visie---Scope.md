@@ -19,6 +19,10 @@ Om zo vakken op te zoeken, te archiveren, keuren, een nieuw vak voor te stellen,
 ## Tim
 Ik wil leren omgaan met LitElement, Vaadin-Router en Redux om dynamisch een tabel in te kunnen vullen zodat ik genoeg kennis heb voor het maken van mij user story (Als Student kan ik vakken opzoeken zodat ik informatie kan vinden over een vak).
 
+
+***
+
+
 "Voor deze learning story zouden we dan net als voor een User Story een template kunnen
 invullen. Want de vraag die nu ontstaan zijn. Welke kennis is nodig om de Login User Story
 te realiseren? Hoe kom je aan deze kennis? Hoe toon je aan dat je over de kennis beschikt?"
