@@ -1,5 +1,12 @@
 # Visie
-Rollen studenten, onderwijscommissie, examencommissie, onderwijscoördinator, administrator.
+Een applicatie waarin je kunt inloggen als:
 
+* Student
+* Onderwijscommissie
+* Examencommissie
+* Onderwijscoördinator
+* Administrator 
+
+Om zo vakken op te zoeken, te archiveren, keuren, een nieuw vak voor te stellen, een opmerking achter te laten, het importeren en exporteren van een Excel bestand en het bekijken van de versiegeschiedenis van de geïmporteerde (oude) Excel bestanden. 
 
 # Scope
