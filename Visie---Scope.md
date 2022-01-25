@@ -148,6 +148,22 @@ Alles wat ik gedaan heb en moest doen staan in de documentatie en de [damian-dev
 ***
 
 ### Kevin
+Deze periode wil ik graag leren over custom components in javascript met behulp van litelement. Verder wil ik ook graag leren hoe state management werkt met redux en hoe single page applications werken met vaadin router.
+
+***
+
+#### Welke kennis is nodig?
+Om dit te bereiken is kennis nodig van javascript, redux en andere web gerelateerde onderdelen zoals HTML en CSS.
+
+***
+#### Hoe kom ik aan deze kennis?
+Door het lezen van de slides op canvas, het lezen van documentatie en youtube video's
+
+#### Hoe toon ik aan dat ik over de kennis beschik?
+Door het uit op een correcte wijze uit te werken in het project 
+
+***
+***
 
 ### Ewout
 Ik wil dit blok graag leren over hoe ik een lit-element kan integreren in javascript files, hoe een custom component gemaakt wordt en hoe daarmee gewerkt moet worden. Ik heb naar mijn mening nog niet zo veel kennis van javascript als ik zou willen dus dit is een goede manier om er meer over te weten te komen.
