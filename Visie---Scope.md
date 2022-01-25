@@ -59,6 +59,10 @@ Via de branch: [tim-devlopment-2](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP
 ### Jelle
 Ik wil zelf meer leren over de basis van javascript zodat ik goed mijn web-componenten kan maken en om zo mijn user-stories af te kunnen ronden, ik merk dat ik nog te weinig kennis heb van simpele veel gebruikte dingen in javascript. Ik vind dat belangrijk om te leren zodat ik gemakkelijker lit-element, vaadin-router en redux kan gebruiken.
 
+
+***
+
+
 #### Welke kennis is nodig?
 Veel gebruikte dingen in javascript zijn bijvoorbeeld arrow functies. Of het verschil tussen bijvoorbeeld Const en Let. Of dingen zoals Arrays en alle bijhorende functies daarbij (map bijvoorbeeld). Ook is het belangrijk om te weten hoe je events kan aanmaken en opvangen. Als laatste is het weten hoe objecten zijn opgebouwd erg belangrijk. 
 
