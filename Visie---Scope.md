@@ -109,3 +109,19 @@ Alles wat ik gedaan heb en moest doen staan in de documentatie en de [damian-dev
 ### Kevin
 
 ### Ewout
+
+## Enabler Stories
+> Als team moeten we eerst {enabler}, zodat {doel}.
+
+### Enabler Story 1.
+Als team moeten we eerst de Vaadin-router implementatie werkend hebben, zodat de components goed ingeladen worden per url. <br/>
+[Vaadin-router](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/blob/main/src/misc/routes.js)
+
+### Enabler Story 2.
+Als team moet elke html pagina (wireframe) omgezet worden naar een custom component, zodat deze in javascript met data/objecten kunnen werken. <br/>
+[Components](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/main/src/components)
+
+### Enabler Story 3.
+Als team moet de applicatie online worden gezet, zodat gekeken kan worden of die online nog werkt. <br/>
+[Heroku](https://groepzeroprfep.herokuapp.com/)
+
