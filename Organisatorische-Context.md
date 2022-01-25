@@ -1,1 +1,1 @@
-_Hier komt later de Organisatorische Context_
+Hogeschool Utrecht is een plek waar studenten, docenten en professionals elke dag samen bouwen aan de toekomst. Met hoogwaardig onderwijs en onderzoek werkt de HU aan professionalisering en innovatie van de beroepspraktijk. Dat doen we vanuit het centrum van Nederland, de regio Utrecht, internationaal bekend om zijn sterke economie en vernieuwende bedrijven.
