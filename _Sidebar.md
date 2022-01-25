@@ -2,7 +2,6 @@
 
 [[Aanleiding/Kwestie|Aanleiding---Kwestie]] <br/>
 [[Organisatorische Context|Organisatorische-Context]] <br/> 
-[[User Stories|User-Stories]] <br/> 
 [[Visie/Scope|Visie---Scope]] 
 <hr/>
 
