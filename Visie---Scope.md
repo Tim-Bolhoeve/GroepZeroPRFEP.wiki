@@ -150,6 +150,23 @@ Alles wat ik gedaan heb en moest doen staan in de documentatie en de [damian-dev
 ### Kevin
 
 ### Ewout
+Ik wil dit blok graag leren over hoe ik een lit-element kan integreren in javascript files, hoe een custom component gemaakt wordt en hoe daarmee gewerkt moet worden. Ik heb naar mijn mening nog niet zo veel kennis van javascript als ik zou willen dus dit is een goede manier om er meer over te weten te komen.
+
+
+***
+
+
+#### Welke kennis is nodig?
+Een basiskennis van Javascript en de algemene en potentiële cohesie daarvan met html. Daarbij is het ook belangrijk om de samenhang en duidelijke indeling van javascript en html files onder de knie te hebben.
+
+#### Hoe kom ik aan deze kennis?
+Door veel documentatie te bekijken, veel te googlen en filmpjes te bekijken.
+
+#### Hoe toon ik aan dat ik over de kennis beschik?
+Door het bovenstaande goed uit te voeren op mijn branch: [ewout-development](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/ewout-development).
+
+***
+***
 
 ## Enabler Stories
 > Als team moeten we eerst {enabler}, zodat {doel}.
