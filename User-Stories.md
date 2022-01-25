@@ -8,10 +8,14 @@ Als Student kan ik vakken opzoeken zodat ik informatie kan vinden over een vak.
 
 Als Student kan ik zoekopdrachten filteren zodat ik gemakkelijk en snel precies kan zoeken waar ik naar zoek.
 
+Als Student kan ik vakken bekijken zodat ik het overzicht kan houden.
+
 ### Jelle
 Als Student kan ik de gegevens van het vervangende vak inzien zodat ik deze informatie kan gebruiken voor het inschrijven.
 
 Als examencommissie kan ik een bezem vak archiveren zodat er zodra er een bezem vak niet meer gedoceerd wordt, deze geen verwarring kan brengen onder studenten en docenten.
+
+Als Student kan ik vakken bekijken zodat ik het overzicht kan houden.
 
 ### Damian
 Als onderwijscommissie kan ik een opmerking bij een vak achterlaten om zo extra informatie door te kunnen geven aan andere bevoegde leden.
