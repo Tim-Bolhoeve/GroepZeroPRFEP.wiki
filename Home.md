@@ -1,5 +1,5 @@
 # Visie/Scope Document
 
-_Kijk in de sidebar voor de inhoudsopgave_
+_Zie sidebar voor de inhoudsopgave_
 
 _Een website applicatie gemaakt op de HU door studentengroep "Zero"_
