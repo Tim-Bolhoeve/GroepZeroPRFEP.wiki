@@ -67,7 +67,7 @@ Ik wil zelf meer leren over de basis van javascript zodat ik goed mijn web-compo
 Veel gebruikte dingen in javascript zijn bijvoorbeeld arrow functies. Of het verschil tussen bijvoorbeeld Const en Let. Of dingen zoals Arrays en alle bijhorende functies daarbij (map bijvoorbeeld). Ook is het belangrijk om te weten hoe je events kan aanmaken en opvangen. Als laatste is het weten hoe objecten zijn opgebouwd erg belangrijk. 
 
 #### Hoe kom ik aan deze kennis?
-Deze kennis is te vinden door goed de officiële documentatie door te lezen en door naar meerdere bronnen te kijken zodat ik een goed beeld krijg van de opgezochte termen. Een goede bron om meer over de basis van javascript te leren is bijvoorbeeld: [Mozilla Developer](https://developer.mozilla.org)..
+Deze kennis is te vinden door goed de officiële documentatie door te lezen en door naar meerdere bronnen te kijken zodat ik een goed beeld krijg van de opgezochte termen. Een goede bron om meer over de basis van javascript te leren is bijvoorbeeld: [Mozilla Developer](https://developer.mozilla.org).
 
 Als ik snel en gemakkelijk een stukje javascript code wil ga ik naar de website [w3schools](https://www.w3schools.com/).
 Als ik om een of andere reden de documentatie niet goed begrijp helpt het altijd om er op [YouTube](https://www.youtube.com/) een uitleg video over te kijken.
