@@ -56,6 +56,11 @@ Veel informatie uit de les / slides van de presentatie (die op te zoeken zijn in
 #### Hoe toon ik aan dat ik over de kennis beschik?
 Via de branch: [tim-devlopment-2](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/tim-development-2) en daarin de commits die ik heb gemaakt.
 
+
+***
+***
+
+
 ### Jelle
 Ik wil zelf meer leren over de basis van javascript zodat ik goed mijn web-componenten kan maken en om zo mijn user-stories af te kunnen ronden, ik merk dat ik nog te weinig kennis heb van simpele veel gebruikte dingen in javascript. Ik vind dat belangrijk om te leren zodat ik gemakkelijker lit-element, vaadin-router en redux kan gebruiken.
 
@@ -77,6 +82,11 @@ Door de opgenoemde items van javascript op meerdere plekken op de juiste manier 
 [UserStory-8](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/UserStory-8) <br/>
 [UserStory-7](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/UserStory-7) 
 
+
+***
+***
+
+
 ### Damian
 Voor deze periode wil ik graag leren hoe ik met Lit-Element, redux en Vaadin-Router een custom component kan maken die data kan opslaan en actions kan uitvoeren die ervoor zorgt dat data gekeurd kan worden.
 
@@ -93,6 +103,8 @@ De meeste informatie komt van de slides en google. Sites als w3school en StackOv
 #### Hoe toon ik aan dat ik over de kennis beschik?
 Alles wat ik gedaan heb en moest doen staan in de documentatie en de [damian-development](https://github.com/Tim-Bolhoeve/GroepZeroPRFEP/tree/damian-development) branch.
 
+***
+***
 
 ### Kevin
 
