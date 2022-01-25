@@ -17,7 +17,7 @@ Om zo vakken op te zoeken, te archiveren, keuren, een nieuw vak voor te stellen,
 # Learning Stories (individueel)
 
 ### Tim
-Ik wil leren omgaan met LitElement en Redux om zo dynamische single page applications te maken.
+Ik wil leren omgaan met LitElement en Redux om dynamisch een tabel in te kunnen vullen zodat ik genoeg kennis heb voor het maken van mij user story (Als Student kan ik vakken opzoeken zodat ik informatie kan vinden over een vak).
 
 ### Jelle
 
