@@ -155,7 +155,6 @@ Deze periode wil ik graag leren over custom components in javascript met behulp 
 #### Welke kennis is nodig?
 Om dit te bereiken is kennis nodig van javascript, redux en andere web gerelateerde onderdelen zoals HTML en CSS.
 
-***
 #### Hoe kom ik aan deze kennis?
 Door het lezen van de slides op canvas, het lezen van documentatie en youtube video's
 
